@@ -6,69 +6,64 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "51997937414",
     whatsappDestino: "",
     titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 17 al sábado 21 de noviembre",
+    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 17 de noviembre",
-            imagenes: ["img/17.jpg"],
-            copy: `¿Casa bonita o compra inteligente? 🏡
+            diaSemana: "Martes 24 de noviembre",
+            imagenes: ["img/24.jpg"],
+            copy: `🏡 Lo que no se ve detrás de una publicación inmobiliaria.
 
-Una propiedad puede enamorarte, pero antes de comprar, evalúa:
+🔎 Investigar, coordinar, verificar información y dar seguimiento son tareas esenciales de nuestro trabajo.
+📋 Mostrar una propiedad puede tomar minutos, pero preparar una comunicación clara y responsable requiere mucho más.
 
-🏡 Funcionalidad: ¿Se adapta a ti?
-📍 Ubicación: ¿Está bien conectada?
-💰 Costos: ¿Se ajusta a tu presupuesto?
-📈 Valorización: ¿Tiene potencial?
-🔑 Futuro: ¿Será fácil venderla o alquilarla?
-
-No compres solo lo que te gusta. Elige lo que también conviene a tu futuro.`
+✨ Hoy quiero compartir contigo esa parte del trabajo inmobiliario que pocas veces se ve, pero que marca la diferencia. 🤝`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 19 de noviembre",
-            imagenes: ["img/19.jpg"],
-            copy: `¿Dónde es más rentable invertir en Lima? 📈
+            diaSemana: "Jueves 26 de noviembre",
+            imagenes: ["img/26.jpg"],
+            copy: `🏡 ¡Que la emoción no te haga comprar a ciegas!
 
-Según datos del BCR, estos distritos presentan los menores plazos estimados para recuperar una inversión mediante alquileres:
+Antes de comprar una propiedad, verifica estos 3 puntos:
 
-🏡 Lince: 13.7 años
+📄 Situación legal: revisa la partida registral en SUNARP y comprueba si existen cargas o gravámenes.
 
-📍 La Molina: 14.6 años
+💰 Gastos adicionales: considera notaría, registros e impuestos aplicables.
 
-🏙️ Surquillo: 14.9 años
+📍 Ubicación: evalúa accesos, seguridad, servicios y desarrollo de la zona.
 
-🔑 Jesús María: 15 años
+✅ Una compra informada es una compra más segura.`
+        },
 
-Invertir bien también significa elegir una ubicación con potencial de rentabilidad.`
+        {
+            tipo: "video",
+            diaSemana: "Viernes 27 de noviembre",
+            imagenes: ["img/27.jpg"],
+            copy: `📲🏡 ¡Conectemos en Instagram!
+
+¿Buscas una propiedad o quieres conocer más sobre el mundo inmobiliario? 🔑
+✨ En mi cuenta comparto novedades, propiedades y consejos útiles para ayudarte a tomar mejores decisiones y acercarte a tu próximo hogar.
+
+🤝 ¡Sigamos en contacto! Encuéntrame en Instagram:
+
+👉 @lflores.bienesraices`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Viernes 20 de noviembre",
-            imagenes: ["img/20.jpg"],
-            copy: `No se trata de mostrarte muchas propiedades, sino de encontrar la indicada. 🏡
+            diaSemana: "Sábado 28 de noviembre",
+            imagenes: ["img/28.jpg"],
+            copy: `🏡 3 razones por las que tu propiedad no se vende
 
-- Cada persona tiene necesidades, sueños y prioridades diferentes.
-- Por eso, primero escucho lo que buscas para ayudarte a tomar la mejor decisión.
-- Mi compromiso es acompañarte con dedicación, confianza y transparencia en cada paso.`
-        },
+💰 Precio fuera del mercado: un valor poco competitivo puede alejar compradores.
 
-        {
-            tipo: "video",
-            diaSemana: "Sábado 21 de noviembre",
-            imagenes: ["img/21.jpg"],
-            copy: `¿Tu propiedad podría generar más ingresos? 🏡
+📸 Fotos poco atractivas: una buena presentación marca la diferencia.
 
-Los precios de alquiler registraron importantes aumentos anuales en Lima:
+📢 Poca visibilidad: publicar no es suficiente; necesitas llegar al comprador adecuado.
 
-📈 Jesús María: +23.3%
-📈 Surco: +18.6%
-📈 San Borja: +18.1%
-📈 Lince: +17.2%
-
-Conocer el mercado te ayuda a establecer un precio competitivo y aprovechar mejor tu propiedad.`
+✨ Vender una propiedad requiere más que un anuncio. ¡Necesitas una estrategia!`
         }
     ]
 };
