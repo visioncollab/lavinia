@@ -5,65 +5,70 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Lavinia Flores | MVCS PN-7714",
     whatsappPublicaciones: "51997937414",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡 Lo que no se ve detrás de una publicación inmobiliaria.
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡✨ ¡No tienes que saberlo todo para ser una buena asesora inmobiliaria!
 
-🔎 Investigar, coordinar, verificar información y dar seguimiento son tareas esenciales de nuestro trabajo.
-📋 Mostrar una propiedad puede tomar minutos, pero preparar una comunicación clara y responsable requiere mucho más.
+🔎 El profesionalismo también se demuestra cuando investigas, verificas información y brindas respuestas claras y confiables.
 
-✨ Hoy quiero compartir contigo esa parte del trabajo inmobiliario que pocas veces se ve, pero que marca la diferencia. 🤝`
+🤝 La credibilidad no está en aparentar que lo sabes todo, sino en trabajar con responsabilidad, honestidad y compromiso.
+💛 Porque una buena asesoría se construye con confianza, no con respuestas improvisadas.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
-            copy: `🏡 ¡Que la emoción no te haga comprar a ciegas!
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🏡 ¡Nuevos recursos para el acceso a la vivienda en Perú!
 
-Antes de comprar una propiedad, verifica estos 3 puntos:
+El Gobierno aprobó financiamiento adicional que contempla tres importantes beneficios habitacionales:
 
-📄 Situación legal: revisa la partida registral en SUNARP y comprueba si existen cargas o gravámenes.
+🔹 Bono Familiar Habitacional para adquirir una vivienda nueva.
+🔹 Bono para construir en terreno propio.
+🔹 Bono de Arrendamiento de Vivienda para Emergencias.
 
-💰 Gastos adicionales: considera notaría, registros e impuestos aplicables.
+Estas medidas forman parte de la estrategia de prevención y respuesta frente al fenómeno El Niño 2026-2027.
 
-📍 Ubicación: evalúa accesos, seguridad, servicios y desarrollo de la zona.
+🔑 Una iniciativa que busca facilitar el acceso a la vivienda y proteger a las familias en situación de vulnerabilidad.
 
-✅ Una compra informada es una compra más segura.`
+📌 Fuente: Diario Gestión | 28 de noviembre de 2026.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `📲🏡 ¡Conectemos en Instagram!
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
+            copy: `🏠 ¿Qué es el área ocupada y el área techada?
 
-¿Buscas una propiedad o quieres conocer más sobre el mundo inmobiliario? 🔑
-✨ En mi cuenta comparto novedades, propiedades y consejos útiles para ayudarte a tomar mejores decisiones y acercarte a tu próximo hogar.
+Aunque parecen conceptos similares, conocer sus diferencias es fundamental al comprar una propiedad.
 
-🤝 ¡Sigamos en contacto! Encuéntrame en Instagram:
+🔹 Área techada: superficie de la propiedad que cuenta con techo, incluyendo dormitorios, cocina, baños y otros ambientes cubiertos.
 
-👉 @lflores.bienesraices`
+🔹 Área ocupada: comprende el área techada y las áreas sin techar de uso exclusivo, como terrazas, patios y jardines.
+
+📐 Por ejemplo, un departamento con 80 m² techados y una terraza descubierta de 20 m² puede tener un área ocupada de 100 m².
+
+💡 Antes de comprar, verifica ambas medidas en la documentación de la propiedad.
+
+¡Una compra inteligente comienza con información clara!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏡 3 razones por las que tu propiedad no se vende
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🏡✨ ¿Qué dicen tus clientes de ti cuando termina una operación inmobiliaria?
 
-💰 Precio fuera del mercado: un valor poco competitivo puede alejar compradores.
+🤝 La experiencia de un cliente permanece mucho después de cerrar una venta o alquiler.
 
-📸 Fotos poco atractivas: una buena presentación marca la diferencia.
+⏰ La puntualidad, la buena comunicación y el acompañamiento construyen una reputación que ninguna publicidad puede reemplazar.
 
-📢 Poca visibilidad: publicar no es suficiente; necesitas llegar al comprador adecuado.
-
-✨ Vender una propiedad requiere más que un anuncio. ¡Necesitas una estrategia!`
+💛 Porque un cliente satisfecho no solo recuerda tu trabajo, ¡también te recomienda! 🔑`
         }
     ]
 };
