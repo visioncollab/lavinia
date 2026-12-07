@@ -6,69 +6,55 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "51997937414",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡✨ ¡No tienes que saberlo todo para ser una buena asesora inmobiliaria!
-
-🔎 El profesionalismo también se demuestra cuando investigas, verificas información y brindas respuestas claras y confiables.
-
-🤝 La credibilidad no está en aparentar que lo sabes todo, sino en trabajar con responsabilidad, honestidad y compromiso.
-💛 Porque una buena asesoría se construye con confianza, no con respuestas improvisadas.`
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `🙏✨ Que la Inmaculada Concepción llene nuestros hogares de paz, amor y bendiciones. ¡Feliz 8 de diciembre! 💙`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🏡 ¡Nuevos recursos para el acceso a la vivienda en Perú!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `🏡 ¿QUÉ DEBES EVALUAR ANTES DE COMPRAR UN DEPARTAMENTO?
 
-El Gobierno aprobó financiamiento adicional que contempla tres importantes beneficios habitacionales:
+📍 Ubicación y conectividad.
+🏢 Estado y antigüedad del inmueble.
+💰 Gastos de mantenimiento.
+📋 Documentación y situación registral.
+📈 Potencial de valorización.
 
-🔹 Bono Familiar Habitacional para adquirir una vivienda nueva.
-🔹 Bono para construir en terreno propio.
-🔹 Bono de Arrendamiento de Vivienda para Emergencias.
-
-Estas medidas forman parte de la estrategia de prevención y respuesta frente al fenómeno El Niño 2026-2027.
-
-🔑 Una iniciativa que busca facilitar el acceso a la vivienda y proteger a las familias en situación de vulnerabilidad.
-
-📌 Fuente: Diario Gestión | 28 de noviembre de 2026.`
+No solo estás comprando una vivienda, también estás construyendo tu patrimonio.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🏠 ¿Qué es el área ocupada y el área techada?
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏙️ LINSIDRO: UNA NUEVA APUESTA INMOBILIARIA
 
-Aunque parecen conceptos similares, conocer sus diferencias es fundamental al comprar una propiedad.
+La zona de Lince cercana a San Isidro continúa despertando el interés de las inmobiliarias. Barqueros anuncia una inversión superior a S/ 20 millones y proyecta desarrollar cuatro nuevos proyectos durante el 2027.
 
-🔹 Área techada: superficie de la propiedad que cuenta con techo, incluyendo dormitorios, cocina, baños y otros ambientes cubiertos.
+📍 La ubicación estratégica, la conectividad y la cercanía a centros empresariales son factores importantes para quienes buscan invertir en esta zona.
 
-🔹 Área ocupada: comprende el área techada y las áreas sin techar de uso exclusivo, como terrazas, patios y jardines.
-
-📐 Por ejemplo, un departamento con 80 m² techados y una terraza descubierta de 20 m² puede tener un área ocupada de 100 m².
-
-💡 Antes de comprar, verifica ambas medidas en la documentación de la propiedad.
-
-¡Una compra inteligente comienza con información clara!`
+📰 Fuente: Gestión | 2 de diciembre de 2026.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🏡✨ ¿Qué dicen tus clientes de ti cuando termina una operación inmobiliaria?
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `🔎 ¿CÓMO SABER SI UNA PROPIEDAD ESTÁ A PRECIO DE MERCADO?
 
-🤝 La experiencia de un cliente permanece mucho después de cerrar una venta o alquiler.
+✅ Compara propiedades similares en la zona.
+✅ Analiza el precio por metro cuadrado.
+✅ Considera la antigüedad y el estado de conservación.
+✅ Evalúa la demanda inmobiliaria del sector.
 
-⏰ La puntualidad, la buena comunicación y el acompañamiento construyen una reputación que ninguna publicidad puede reemplazar.
-
-💛 Porque un cliente satisfecho no solo recuerda tu trabajo, ¡también te recomienda! 🔑`
+Una correcta valoración facilita la negociación y te permite tomar mejores decisiones inmobiliarias. 🤝`
         }
     ]
 };
