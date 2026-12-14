@@ -6,55 +6,58 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "51997937414",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
+    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 8 de diciembre",
-            imagenes: ["img/8.jpg"],
-            copy: `🙏✨ Que la Inmaculada Concepción llene nuestros hogares de paz, amor y bendiciones. ¡Feliz 8 de diciembre! 💙`
+            diaSemana: "Martes 15 de diciembre",
+            imagenes: ["img/15.jpg"],
+            copy: `💛 Porque tu confianza vale mucho más que una venta inmediata.
+🏡 Una buena asesora inmobiliaria también sabe decir: «Esta propiedad no es para ti».
+
+No se trata de vender por vender, sino de encontrar la propiedad que realmente se adapte a tus necesidades y presupuesto.
+
+🤝 Mi compromiso es asesorarte con honestidad y ayudarte a tomar la mejor decisión.
+
+💛 Tu confianza vale más que cualquier venta.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 10 de diciembre",
-            imagenes: ["img/10.jpg"],
-            copy: `🏡 ¿QUÉ DEBES EVALUAR ANTES DE COMPRAR UN DEPARTAMENTO?
+            diaSemana: "Jueves 17 de diciembre",
+            imagenes: ["img/17.jpg"],
+            copy: `⏳ ¿Cuánto tiempo permanece una vivienda en el mercado?
+En Lima y Callao, el plazo estimado para agotar la oferta de viviendas nuevas pasó de 27 a 20 meses durante 2026.
 
-📍 Ubicación y conectividad.
-🏢 Estado y antigüedad del inmueble.
-💰 Gastos de mantenimiento.
-📋 Documentación y situación registral.
-📈 Potencial de valorización.
+Este indicador, conocido como velocidad de absorción inmobiliaria, refleja el ritmo de comercialización de las propiedades.
 
-No solo estás comprando una vivienda, también estás construyendo tu patrimonio.`
+Conocerlo permite entender mejor la demanda y evaluar las oportunidades del mercado.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 11 de diciembre",
-            imagenes: ["img/11.jpg"],
-            copy: `🏙️ LINSIDRO: UNA NUEVA APUESTA INMOBILIARIA
+            diaSemana: "Viernes 18 de diciembre",
+            imagenes: ["img/18.jpg"],
+            copy: `🏙️ El segmento medio de Lima gana protagonismo inmobiliario.
 
-La zona de Lince cercana a San Isidro continúa despertando el interés de las inmobiliarias. Barqueros anuncia una inversión superior a S/ 20 millones y proyecta desarrollar cuatro nuevos proyectos durante el 2027.
+Según Macroconsult, los departamentos de este segmento registraron un incremento de precios del 13% y destacaron por sus retornos de alquiler.
 
-📍 La ubicación estratégica, la conectividad y la cercanía a centros empresariales son factores importantes para quienes buscan invertir en esta zona.
+📈 Las oportunidades no siempre están en las zonas más costosas. La clave está en evaluar el precio, la demanda y el potencial de cada ubicación.
 
-📰 Fuente: Gestión | 2 de diciembre de 2026.`
+🔑 ¿Buscas comprar para vivir o invertir?
+
+Fuente: Gestión – Macroconsult, 8 de diciembre de 2026.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 12 de diciembre",
-            imagenes: ["img/12.jpg"],
-            copy: `🔎 ¿CÓMO SABER SI UNA PROPIEDAD ESTÁ A PRECIO DE MERCADO?
+            diaSemana: "Sábado 19 de diciembre",
+            imagenes: ["img/19.jpg"],
+            copy: `📖 Diccionario inmobiliario: Cargas y gravámenes
 
-✅ Compara propiedades similares en la zona.
-✅ Analiza el precio por metro cuadrado.
-✅ Considera la antigüedad y el estado de conservación.
-✅ Evalúa la demanda inmobiliaria del sector.
+Son restricciones u obligaciones que afectan a una propiedad, como hipotecas, embargos o servidumbres.
 
-Una correcta valoración facilita la negociación y te permite tomar mejores decisiones inmobiliarias. 🤝`
+🔍 Antes de comprar un inmueble, revisa su partida registral para conocer su situación legal y evitar sorpresas.`
         }
     ]
 };
